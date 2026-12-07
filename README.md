@@ -26,7 +26,8 @@ To create the solid model from given drawing and section the solid model
 
 <img width="1016" height="516" alt="Screenshot 2026-12-07 164929" src="https://github.com/user-attachments/assets/9c2206e9-c4fc-4754-9eb7-87950a5c8577" />
 
-<img width="1012" height="740" alt="Screenshot 2026-12-07 164953" src="https://github.com/user-attachments/assets/afb8934c-8883-41ce-adbf-ce4c4376c1c1" />
+<img width="1012" height="553" alt="Screenshot 2026-12-07 164935" src="https://github.com/user-attachments/assets/3162e3c0-bdd7-4a53-bdb5-79c66bdf58fd" />
+
 
 
  8. Select the top face of the cylindrical portion and create a sketch. Draw a concentric circle of 20 mm diameter.
@@ -36,8 +37,7 @@ To create the solid model from given drawing and section the solid model
  10. Use the Hole command or Extrude Cut to create the two mounting holes through the base.
  11. Select the side face of the central cylindrical portion and create a sketch. Draw a circle of 6 mm diameter at the specified position.
  12.  Use the Extrude Cut command to create the side hole as shown in the given drawing. 14. Check all the dimensions and make the necessary adjustments to match the given engineering drawing. 15. Finally, save the completed 3D model.
-     
-<img width="1012" height="740" alt="Screenshot 2026-12-07 164953" src="https://github.com/user-attachments/assets/93f96122-3864-48e3-8750-6a2584393967" />
+
 
 
 <img width="1003" height="655" alt="Screenshot 2026-12-07 164959" src="https://github.com/user-attachments/assets/c40ebfd1-a649-4476-b9be-3207902a023f" />
